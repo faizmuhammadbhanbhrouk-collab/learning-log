@@ -6,6 +6,7 @@ This is my daily learning log — one entry every day about what I actually lear
 
 ## Entries
 
+- [Day 4 — 16 December 2026](entries/2026-12-16.md) — STC Developers LinkedIn post, honest job review and profile-photo upload fix live
 - [Day 3 — 15 December 2026](entries/2026-12-15.md) — STC Developers offline mode, cross-device progress, profile photo, bookmarks, Topper of the Week and responsive portfolio projects
 - [Day 2 — 14 December 2026](entries/2026-12-14.md) — JavaScript `.value` lesson, LinkedIn post, job review and STC hosting cleanup
 - [Day 1 — 13 December 2026](entries/2026-12-13.md) — GitHub profile README, pinned repos and profile improvements
