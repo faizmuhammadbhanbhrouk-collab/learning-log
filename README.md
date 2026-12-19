@@ -6,6 +6,7 @@ This is my daily learning log — one entry every day about what I actually lear
 
 ## Entries
 
+- [Day 6 — 18 December 2026](entries/2026-12-18.md) — STC Developers Attendance, Theme Colors, animations and Personal / Not Personal login choice, Open World Game graphics upgrade, FM_Templates LinkedIn post and honest job review
 - [Day 5 — 17 December 2026](entries/2026-12-17.md) — Python course topics and student notes PDF, STC Developers Progress Graph, Doubt Box, Category ZIP and What's New box, STC Blog LinkedIn post and honest job review
 - [Day 4 — 16 December 2026](entries/2026-12-16.md) — STC Developers LinkedIn post, honest job review and profile-photo upload fix live
 - [Day 3 — 15 December 2026](entries/2026-12-15.md) — STC Developers offline mode, cross-device progress, profile photo, bookmarks, Topper of the Week and responsive portfolio projects
