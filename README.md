@@ -6,6 +6,10 @@ This is my daily learning log — one entry every day about what I actually lear
 
 ## Entries
 
+- [Day 12 — 24 December 2026](entries/2026-12-24.md) — FM_Templates LinkedIn post on learning by exploring template examples, honest job review, and Day 11 entry prepared after an interrupted push
+- [Day 11 — 23 December 2026](entries/2026-12-23.md) — STC Blog LinkedIn post on writing about what you learn, honest job review, and Day 9 + Day 10 entries prepared after interrupted pushes
+- [Day 10 — 22 December 2026](entries/2026-12-22.md) — STC Developers Code Check LinkedIn post, honest job review, and Day 9 entry prepared after an interrupted push
+- [Day 9 — 21 December 2026](entries/2026-12-21.md) — STC Developers in-portal 3-tab assignment view, projects fast-open, next-assignment fix, Farq highlight, Hint and device-only code auto-save, Sir Mukesh collaborator invitation, Portfolio LinkedIn post and honest job review
 - [Day 8 — 20 December 2026](entries/2026-12-20.md) — STC Developers Code Check, progress reset to 0 with old record archived, Developer Tools (Project Ideas + Error Samjhao), draggable Feedback button, lag fix, Thar 4x4 story/phone/Karachi Highway/sea expansion, Advanced POS ERP LinkedIn post and honest job review
 - [Day 7 — 19 December 2026](entries/2026-12-19.md) — STC Developers floating glass header with ☰ menu, Welcome animation, Code Practice Games, new animations and Glow Dot cursor, new Thar 4x4 — Umerkot Mission open-world game, FM_Notes LinkedIn post and honest job review
 - [Day 6 — 18 December 2026](entries/2026-12-18.md) — STC Developers Attendance, Theme Colors, animations and Personal / Not Personal login choice, Open World Game graphics upgrade, FM_Templates LinkedIn post and honest job review
