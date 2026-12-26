@@ -6,6 +6,7 @@ This is my daily learning log — one entry every day about what I actually lear
 
 ## Entries
 
+- [Day 13 — 25 December 2026](entries/2026-12-25.md) — STC Developers profile overlay and double-scrollbar fixes, Day 9–12 entries pushed live, internship application sent, new University of Sindh website with 56 departments, Thar 4x4 district map and lag work, LinkedIn blocked day reported honestly
 - [Day 12 — 24 December 2026](entries/2026-12-24.md) — FM_Templates LinkedIn post on learning by exploring template examples, honest job review, and Day 11 entry prepared after an interrupted push
 - [Day 11 — 23 December 2026](entries/2026-12-23.md) — STC Blog LinkedIn post on writing about what you learn, honest job review, and Day 9 + Day 10 entries prepared after interrupted pushes
 - [Day 10 — 22 December 2026](entries/2026-12-22.md) — STC Developers Code Check LinkedIn post, honest job review, and Day 9 entry prepared after an interrupted push
