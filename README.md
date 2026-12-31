@@ -6,6 +6,7 @@ This is my daily learning log — one entry every day about what I actually lear
 
 ## Entries
 
+- [Day 18 — 30 December 2026](entries/2026-12-30.md) — Animation Library Website grown to 501 animations with Venom Goo Button, dark premium neon theme as default plus lightweight lag fix, GTA Vice City white/missing texture correction and reversible texture test, LinkedIn blocked day reported honestly with 0 jobs reviewed
 - [Day 17 — 29 December 2026](entries/2026-12-29.md) — Animation Library Website grown to exactly 500 animations in 33 categories with 24-at-a-time pagination, new Off Road Jeep Game and OFFROAD EXTREME 4×4 with displacement map, Animation Library 500 LinkedIn post live with honest job review, GTA Vice City 1.1 modding lessons and an upside-down display still to fix
 - [Day 16 — 28 December 2026](entries/2026-12-28.md) — Animation Library Website grown 122 to 196 animations in 33 categories with Live Customize, Website Builder, Samjho tab, Favorites, Compare, ultra animated UI, animated background and macOS cursor, Thar 4x4 full graphics-effects list with per-effect toggles, LinkedIn repeat post deleted and post-only-when-new rule, laptop hardware check, honest job review
 - [Day 15 — 27 December 2026](entries/2026-12-27.md) — Animation Library Website built and grown to 122 animations with separate HTML/CSS/JavaScript code tabs and lag protections, liquid buttons, OTP forms and Navigation category from videos, Thar 4x4 PBR textures and lag-first pass after an honest 20% verdict, Advanced POS ERP LinkedIn post live with honest job review
